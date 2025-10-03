@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Save Vault
+Comment=A save manager for non-steam games
+Type=Application
+Icon=com.cherryyeti.savevault
+Exec=save-vault %F
+Terminal=false
+StartupNotify=true
+Categories=COSMIC
+Keywords=COSMIC
+MimeType=
